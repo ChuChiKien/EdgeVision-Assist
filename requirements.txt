@@ -1,0 +1,22 @@
+# Requirements for server.py
+# Python 3.9 - 3.11 supported
+
+# Web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+websockets==12.0
+starlette==0.27.0
+
+# Computer vision & YOLO
+opencv-python==4.8.1.78
+numpy==1.24.3
+Pillow==10.1.0
+ultralytics==8.3.200
+torch==2.0.1
+torchvision==0.15.2
+
+# Environment config
+python-dotenv==1.0.0
+
+# GPU acceleration (optional)
+# pip install torch==2.0.1+cu118 torchvision==0.15.2+cu118 --index-url https://download.pytorch.org/whl/cu118
